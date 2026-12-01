@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">永鸿木业</string>
+    <string name="title_activity_main">永鸿木业</string>
+    <string name="package_name">com.yonghong.timber</string>
+    <string name="custom_url_scheme">com.yonghong.timber</string>
+</resources>

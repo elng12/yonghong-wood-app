@@ -1,0 +1,12 @@
+name = "yonghong-cloud-api"
+main = "src/index.ts"
+compatibility_date = "2026-01-01"
+
+routes = [
+  { pattern = "yh.pixelartvillage.org", custom_domain = true }
+]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "yonghong-timber-db"
+database_id = "aa551a92-9041-48d7-8854-60a5e8e9267f"

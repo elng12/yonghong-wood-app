@@ -1,0 +1,37 @@
+# Local secrets & signing credentials (NEVER commit)
+.env
+.env.*
+!*.env.example
+.telemetry-admin.env
+.keystore.env
+keystore/
+*.jks
+*.keystore
+
+# APK & release binaries
+*.apk
+*.aab
+*.idsig
+
+# Dependencies & build outputs
+node_modules/
+app/dist/
+cloud-api/.wrangler/
+
+# Android / Capacitor generated & local files
+app/android/.gradle/
+app/android/.kotlin/
+app/android/build/
+app/android/app/build/
+app/android/local.properties
+app/android/capacitor-cordova-android-plugins/
+app/android/app/src/main/assets/public/
+app/android/app/src/main/assets/capacitor.config.json
+app/android/app/src/main/assets/capacitor.plugins.json
+app/android/app/src/main/res/xml/config.xml
+
+# OS & editor files
+.DS_Store
+*.log
+.idea/
+.vscode/
